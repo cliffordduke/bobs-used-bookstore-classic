@@ -1,9 +1,14 @@
-﻿using System;
-using Microsoft.Owin;
+using System;
 using System.Security.Claims;
 using System.Threading.Tasks;
 using System.Web;
 using Bookstore.Domain.Customers;
+using Microsoft.AspNetCore.Owin;
+using Microsoft.AspNetCore.Http;
+using Microsoft.Owin;
+using Owin;
+using HttpContext = System.Web.HttpContext;
+
 
 namespace Bookstore.Web.Helpers
 {
